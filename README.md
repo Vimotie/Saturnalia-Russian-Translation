@@ -1,4 +1,4 @@
-# Saturnalia — Русификатор
+# Saturnalia - Русификатор
 
 **Русский перевод игры Saturnalia.**
 
