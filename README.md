@@ -20,6 +20,11 @@
 
 **[Скачать последнюю версию русификатора](../../releases/latest)**
 
+## Обратная связь
+
+- [Telegram](https://t.me/winilllko)
+- [Discord](https://discord.gg/R3UykhAp5B)
+
 ## Версия
 
 Текущая версия: **v1.0.0**
